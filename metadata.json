@@ -1,0 +1,6 @@
+{
+  "name": "Prana Studio",
+  "description": "Premium Dance & Aerial Arts Studio in Krasnodar",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
